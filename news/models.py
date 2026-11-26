@@ -34,7 +34,7 @@ class NewsCategory(models.Model):
 
 
 class News(models.Model):
-    news_title = models.CharField(max_length=255)
+    news_title = models.CharField(max_length=512)
     category = models.ForeignKey(
         NewsCategory, on_delete=models.CASCADE, related_name='news', null=True)
     created_at = models.DateTimeField(default=now)
